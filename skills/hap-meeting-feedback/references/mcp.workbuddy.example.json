@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hap_personal_mcp": {
+      "url": "https://api.mingdao.com/mcp",
+      "headers": {
+        "Authorization": "Bearer <YOUR_HAP_PAT>"
+      }
+    }
+  }
+}
